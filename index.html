@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 歡迎畫面 -->
+        <main id="welcome-screen" class="screen active">
+            <h1 class="title">✨ 神秘運勢占卜 ✨</h1>
+            <p class="subtitle">傾聽宇宙的低語，揭開未知的面紗...<br>請在心中默念你的願望，然後點擊下方按鈕</p>
+            <div class="interactive-area">
+                <canvas id="stars-canvas" width="200" height="200"></canvas>
+                <button id="draw-btn" class="primary-btn">抽取命運之牌 🔮</button>
+            </div>
+        </main>
+
+        <!-- 結果畫面 -->
+        <section id="result-screen" class="screen hidden">
+            <h2 id="result-title" class="result-title"></h2>
+            
+            <div class="result-card">
+                <div class="card-content">
+                    <p id="result-desc" class="result-desc"></p>
+                    
+                    <div class="details-grid">
+                        <div class="detail-item">
+                            <span class="icon">💼</span>
+                            <h3>事業</h3>
+                            <p id="desc-work"></p>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">📚</span>
+                            <h3>學業</h3>
+                            <p id="desc-study"></p>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">❤️</span>
+                            <h3>愛情</h3>
+                            <p id="desc-love"></p>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">💰</span>
+                            <h3>財運</h3>
+                            <p id="desc-money"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p id="result-quote" class="result-quote"></p>
+
+            <button id="retry-btn" class="secondary-btn">↻ 再占卜一次</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
